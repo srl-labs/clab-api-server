@@ -14,7 +14,7 @@ require (
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674
 	github.com/joho/godotenv v1.5.1
 	github.com/msteinert/pam v1.2.0
-	github.com/shirou/gopsutil/v4 v4.26.10
+	github.com/shirou/gopsutil/v4 v4.26.11
 	github.com/spf13/viper v1.21.0
 	// Temporary pin: this is the commit the v0.83.0 release binaries were built from.
 	// The v0.83.0 tag was moved after the Go proxy cached it, so the v0.83.0 module
